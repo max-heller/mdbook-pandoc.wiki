@@ -33,6 +33,7 @@ See the `mainfontfallback, sansfontfallback, monofontfallback` section of [the P
   Install `rsvg-convert` (e.g., [`brew install librsvg`](https://formulae.brew.sh/formula/librsvg) if you're using homebrew)
 
 - ```Error producing PDF.
+  Error producing PDF.
   ! LaTeX Error: Unicode character 中 (U+4E2D)
                  not set up for use with LaTeX.
   ```

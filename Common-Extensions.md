@@ -1,6 +1,4 @@
-# Common Extensions
-
-## Compatibility with `mdbook` Preprocessors
+# Compatibility with `mdbook` Preprocessors
 
 - `mdbook-bib`:
   - Restrict `mdbook-bib` to run only for the HTML backend (see [Locking a preprocessor dependency to a renderer](https://rust-lang.github.io/mdBook/format/configuration/preprocessors.html#locking-a-preprocessor-dependency-to-a-renderer)):
@@ -45,4 +43,4 @@
     bibliography = "bib.bib" # replace with path to your bibliography
     ```
 
-## Common Pandoc Filters
+# Common Pandoc Filters

@@ -1,6 +1,6 @@
 # Compatibility with `mdbook` Preprocessors
 
-- `mdbook-bib`:
+- `mdbook-bib`
   - Restrict `mdbook-bib` to run only for the HTML backend (see [Locking a preprocessor dependency to a renderer](https://rust-lang.github.io/mdBook/format/configuration/preprocessors.html#locking-a-preprocessor-dependency-to-a-renderer)):
     ```toml
     [preprocessor.mdbook-bib]
@@ -42,5 +42,14 @@
     filters = ["mdbook-bib.lua", "citeproc"]
     bibliography = "bib.bib" # replace with path to your bibliography
     ```
+
+- `mdbook-mermaid`
+
+  Use [`mermaid-filter`](https://github.com/raghur/mermaid-filter):
+
+  ```toml
+  [output.pandoc.profile.example]
+  filters = ["mermaid-filter"]
+  ```
 
 # Common Pandoc Filters

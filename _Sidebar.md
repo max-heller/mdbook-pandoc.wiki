@@ -1,3 +1,3 @@
 ## Common Extensions
 
-- [`mdbook-bib`](../mdbook-bib)
+- [`mdbook-bib`](./mdbook-bib)
